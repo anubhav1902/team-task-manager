@@ -67,6 +67,7 @@ function ProjectDetails() {
     // eslint-disable-next-line
 
 }, []);
+
     // ================= HANDLE INPUT =================
     const handleChange = (e) => {
 
